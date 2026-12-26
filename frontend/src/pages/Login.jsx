@@ -12,7 +12,7 @@ import {
 } from 'lucide-react';
 
 export default function Login() {
-  const { login } = useAuth();
+  const { login, demoLogin } = useAuth();
   const [username, setUsername] = useState('');
   const [password, setPassword] = useState('');
   const [showPassword, setShowPassword] = useState(false);
@@ -152,10 +152,14 @@ export default function Login() {
             <div className="grid grid-cols-2 gap-2">
               <button
                 type="button"
-                onClick={() => {
+                onClick={async () => {
                   setUsername('clerk');
                   setPassword('admin123');
                   setError('');
+                  if (import.meta.env.VITE_DEMO_MODE === 'true') {
+                    setLoading(true);
+                    try { await demoLogin('clerk'); } finally { setLoading(false); }
+                  }
                 }}
                 className="px-3 py-2 bg-amber-50 hover:bg-amber-100 border border-amber-300/80 rounded-xl text-left transition"
               >
@@ -167,10 +171,14 @@ export default function Login() {
 
               <button
                 type="button"
-                onClick={() => {
+                onClick={async () => {
                   setUsername('admin');
                   setPassword('admin123');
                   setError('');
+                  if (import.meta.env.VITE_DEMO_MODE === 'true') {
+                    setLoading(true);
+                    try { await demoLogin('admin'); } finally { setLoading(false); }
+                  }
                 }}
                 className="px-3 py-2 bg-slate-100 hover:bg-slate-200 border border-slate-300 rounded-xl text-left transition"
               >
