@@ -1,0 +1,8 @@
+◇ injected env (0) from .env // tip: ⌁ auth for agents [www.vestauth.com]
+◇ injected env (0) from .env // tip: ◈ secrets for agents [www.dotenvx.com]
+[Database] MySQL connected and initialized successfully on localhost:3306/college_sims_db
+==================================================================
+🚀 College Student Information Management System Backend Running
+📡 URL: http://localhost:5000
+🗄️ Database: MySQL (XAMPP localhost:3306/college_sims_db)
+==================================================================

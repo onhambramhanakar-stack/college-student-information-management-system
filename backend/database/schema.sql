@@ -1,0 +1,4 @@
+-- Please refer to /college_sims_db.sql in the project root directory
+-- You can import it directly using phpMyAdmin (http://localhost/phpmyadmin)
+-- Or run via MySQL CLI:
+-- C:\xampp\mysql\bin\mysql.exe -u root < college_sims_db.sql
